@@ -1,0 +1,6 @@
+﻿CREATE PROCEDURE [dbo].[GetMenuByCode]
+	 @Code NVARCHAR(50)
+AS
+BEGIN
+    SELECT * FROM Menus WHERE Code = @Code
+END
